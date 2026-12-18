@@ -1,0 +1,127 @@
+{
+  "origin": "Praça Central",
+  "destination": "Universidade",
+  "walk_min": 4,
+  "routes": [
+    {
+      "line": "101",
+      "name": "Circular Centro",
+      "headway_min": 10,
+      "fare": 4.5,
+      "stops": [
+        {
+          "name": "Praça Central",
+          "min_from_prev": 0
+        },
+        {
+          "name": "Mercado",
+          "min_from_prev": 4
+        },
+        {
+          "name": "Biblioteca",
+          "min_from_prev": 3
+        },
+        {
+          "name": "Hospital",
+          "min_from_prev": 5
+        },
+        {
+          "name": "Universidade",
+          "min_from_prev": 6
+        }
+      ]
+    },
+    {
+      "line": "204",
+      "name": "Expresso Norte",
+      "headway_min": 15,
+      "fare": 4.5,
+      "stops": [
+        {
+          "name": "Praça Central",
+          "min_from_prev": 0
+        },
+        {
+          "name": "Terminal Norte",
+          "min_from_prev": 7
+        },
+        {
+          "name": "Parque",
+          "min_from_prev": 4
+        },
+        {
+          "name": "Universidade",
+          "min_from_prev": 5
+        }
+      ]
+    },
+    {
+      "line": "310",
+      "name": "Perimetral",
+      "headway_min": 8,
+      "fare": 5.0,
+      "stops": [
+        {
+          "name": "Praça Central",
+          "min_from_prev": 0
+        },
+        {
+          "name": "Rodoviária",
+          "min_from_prev": 6
+        },
+        {
+          "name": "Estádio",
+          "min_from_prev": 6
+        },
+        {
+          "name": "Shopping",
+          "min_from_prev": 4
+        },
+        {
+          "name": "Universidade",
+          "min_from_prev": 7
+        }
+      ]
+    },
+    {
+      "line": "412",
+      "name": "Alimentadora",
+      "headway_min": 12,
+      "fare": 4.5,
+      "stops": [
+        {
+          "name": "Praça Central",
+          "min_from_prev": 0
+        },
+        {
+          "name": "Mercado",
+          "min_from_prev": 4
+        },
+        {
+          "name": "Bairro Alto",
+          "min_from_prev": 5
+        }
+      ]
+    },
+    {
+      "line": "518",
+      "name": "Campus",
+      "headway_min": 20,
+      "fare": 4.5,
+      "stops": [
+        {
+          "name": "Bairro Alto",
+          "min_from_prev": 0
+        },
+        {
+          "name": "Jardim",
+          "min_from_prev": 4
+        },
+        {
+          "name": "Universidade",
+          "min_from_prev": 5
+        }
+      ]
+    }
+  ]
+}
